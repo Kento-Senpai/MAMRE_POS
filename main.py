@@ -12,9 +12,8 @@ try:
 except ImportError:
     gspread = None
 
-st.set_page_config(page_title="Mamre Ca-Faith-Eria POS", layout="wide")
+st.set_page_config(page_title="Mamre", layout="wide")
 
-# --- Permanent Storage Paths (anchored to main.py's folder) ---
 BASE_DIR = Path(__file__).resolve().parent
 DATA_FILE = BASE_DIR / "mamre_pos_data.json"
 IMAGES_DIR = BASE_DIR / "product_images"
@@ -56,7 +55,6 @@ CATEGORY_COLORS = {
 }
 
 DEFAULT_MENU = [
-    # --- DRINKS MENU ---
     ("Cafe Latte", 140.00, "Coffee-Based"),
     ("Capuccino", 145.00, "Coffee-Based"),
     ("Hazelnut Latte", 160.00, "Coffee-Based"),
@@ -115,7 +113,7 @@ DEFAULT_MENU = [
     ("Coffee Jelly", 40.00, "Add Ons"),
     ("Sauce / Syrup", 30.00, "Add Ons"),
     ("Nata De Coco", 40.00, "Add Ons"),
-    # --- FOOD MENU ---
+
     ("Beef Nachos", 290.00, "Appetizers"),
     ("Cheezy Nachos", 270.00, "Appetizers"),
     ("Plain Fries", 170.00, "Appetizers"),
@@ -165,7 +163,6 @@ DEFAULT_MENU = [
 ]
 
 
-# --- Google Sheets Helpers ---
 def get_service_account_email() -> str:
     if not CREDS_FILE.exists():
         return ""
@@ -256,7 +253,6 @@ def sync_unsynced_csv_rows(sheet_url: str) -> tuple[bool, str]:
         return False, f"Sync failed: {exc}"
 
 
-# --- Logo, Image & Storage Helpers ---
 def get_store_logo() -> Image.Image:
     if LOGO_FILE.exists():
         try:
@@ -395,7 +391,6 @@ def log_transaction(
     change_given: float,
     sheet_url: str,
 ) -> tuple[bool, str]:
-    """Saves completed order locally to transactions.csv and syncs to Google Sheets."""
     now = datetime.now()
     line_items = []
     total_qty = 0
@@ -440,7 +435,6 @@ def log_transaction(
     return append_row_to_gsheet(row_dict, sheet_url)
 
 
-# --- Session State Initialization ---
 if "pos_data" not in st.session_state:
     st.session_state.pos_data = load_or_init_data()
 
@@ -463,7 +457,6 @@ products = st.session_state.pos_data["products"]
 settings = st.session_state.pos_data["settings"]
 
 
-# --- Callbacks ---
 def sync_settings():
     st.session_state.pos_data["settings"] = {
         "merchant_name": st.session_state.input_merchant,
@@ -500,12 +493,11 @@ def reset_order():
     st.session_state.order_ref = f"ORD-{random.randint(1000, 9999)}"
 
 
-# --- Branded Header ---
 header_logo_col, header_title_col = st.columns([1, 7], vertical_alignment="center")
 with header_logo_col:
     st.image(get_store_logo(), width=110)
 with header_title_col:
-    st.title(f"{settings['merchant_name']} — Point of Sale")
+    st.title(f"{settings['merchant_name']}")
     st.caption("Made with Faith, Served with Love • Est. 2024")
 
 with st.expander("Google Sheets Sync, GCash QR & Store Settings (Auto-Saved)", expanded=False):
@@ -530,7 +522,6 @@ with st.expander("Google Sheets Sync, GCash QR & Store Settings (Auto-Saved)", e
     )
 
     st.divider()
-    st.markdown("**Google Sheets Auto-Sync**")
     sheet_url = st.text_input(
         "Google Sheet URL (or Spreadsheet ID)",
         value=settings.get("google_sheet_url", ""),
@@ -592,13 +583,10 @@ with st.expander("Google Sheets Sync, GCash QR & Store Settings (Auto-Saved)", e
 
 tab_pos, tab_manage = st.tabs(["POS Register", "Manage Items & Pictures"])
 
-# ==========================================
-# TAB 1: POS REGISTER
-# ==========================================
 with tab_pos:
     left_col, right_col = st.columns([2, 1], gap="large")
 
-    # --- Product Grid ---
+
     with left_col:
         st.subheader("Menu Items")
 
@@ -669,7 +657,6 @@ with tab_pos:
                                 use_container_width=True,
                             )
 
-    # --- Current Order & Checkout ---
     with right_col:
         st.subheader(f"Current Order ({st.session_state.order_ref})")
 
@@ -680,7 +667,7 @@ with tab_pos:
                 st.warning(st.session_state.last_saved_msg)
 
         if not st.session_state.cart:
-            st.info("Cart is empty. Click + on any item to start an order.")
+            st.info("Cart is empty.")
         else:
             total_amount = 0.0
             for item_id, qty in list(st.session_state.cart.items()):
@@ -828,9 +815,6 @@ with tab_pos:
                     "Clear Order", on_click=reset_order, use_container_width=True
                 )
 
-# ==========================================
-# TAB 2: MANAGE ITEMS & PICTURES
-# ==========================================
 with tab_manage:
     col_edit, col_add = st.columns(2, gap="large")
 
