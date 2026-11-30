@@ -1,0 +1,634 @@
+{
+  "settings": {
+    "merchant_name": "Mamre Ca-Faith-Eria",
+    "account_id": "0917-000-0000",
+    "currency": "\u20b1",
+    "google_sheet_url": ""
+  },
+  "products": {
+    "mamre_001": {
+      "name": "Cafe Latte",
+      "price": 140.0,
+      "category": "Coffee-Based",
+      "image_file": "mamre_001.png"
+    },
+    "mamre_002": {
+      "name": "Capuccino",
+      "price": 145.0,
+      "category": "Coffee-Based",
+      "image_file": "mamre_002.png"
+    },
+    "mamre_003": {
+      "name": "Hazelnut Latte",
+      "price": 160.0,
+      "category": "Coffee-Based",
+      "image_file": "mamre_003.png"
+    },
+    "mamre_004": {
+      "name": "Caramel Macchiato",
+      "price": 160.0,
+      "category": "Coffee-Based",
+      "image_file": "mamre_004.png"
+    },
+    "mamre_005": {
+      "name": "Americano",
+      "price": 120.0,
+      "category": "Coffee-Based",
+      "image_file": "mamre_005.png"
+    },
+    "mamre_006": {
+      "name": "Cafe Mocha",
+      "price": 150.0,
+      "category": "Coffee-Based",
+      "image_file": "mamre_006.png"
+    },
+    "mamre_007": {
+      "name": "Salted Caramel Latte",
+      "price": 175.0,
+      "category": "Coffee-Based",
+      "image_file": "mamre_007.png"
+    },
+    "mamre_008": {
+      "name": "Vanilla Latte",
+      "price": 160.0,
+      "category": "Coffee-Based",
+      "image_file": "mamre_008.png"
+    },
+    "mamre_009": {
+      "name": "Spanish Latte",
+      "price": 160.0,
+      "category": "Coffee-Based",
+      "image_file": "mamre_009.png"
+    },
+    "mamre_010": {
+      "name": "Coffee Jelly Latte",
+      "price": 175.0,
+      "category": "Coffee-Based",
+      "image_file": "mamre_010.png"
+    },
+    "mamre_011": {
+      "name": "Sea Salt Latte",
+      "price": 175.0,
+      "category": "Coffee-Based",
+      "image_file": "mamre_011.png"
+    },
+    "mamre_012": {
+      "name": "White Chocolate Mocha",
+      "price": 195.0,
+      "category": "Coffee-Based",
+      "image_file": "mamre_012.png"
+    },
+    "mamre_013": {
+      "name": "Lotus Biscoff Latte",
+      "price": 210.0,
+      "category": "Coffee-Based",
+      "image_file": "mamre_013.png"
+    },
+    "mamre_014": {
+      "name": "Cinnamon Mocha",
+      "price": 175.0,
+      "category": "Coffee-Based",
+      "image_file": "mamre_014.png"
+    },
+    "mamre_015": {
+      "name": "Chocolate Latte",
+      "price": 160.0,
+      "category": "Non-Coffee",
+      "image_file": "mamre_015.png"
+    },
+    "mamre_016": {
+      "name": "Strawberry Oreo Cake",
+      "price": 185.0,
+      "category": "Non-Coffee",
+      "image_file": "mamre_016.png"
+    },
+    "mamre_017": {
+      "name": "Blueberry Oreo Cake",
+      "price": 185.0,
+      "category": "Non-Coffee",
+      "image_file": "mamre_017.png"
+    },
+    "mamre_018": {
+      "name": "Choco Berry Latte",
+      "price": 170.0,
+      "category": "Non-Coffee",
+      "image_file": "mamre_018.png"
+    },
+    "mamre_019": {
+      "name": "Strawberry Milk",
+      "price": 160.0,
+      "category": "Non-Coffee",
+      "image_file": "mamre_019.png"
+    },
+    "mamre_020": {
+      "name": "Biscoff Oreo Cake",
+      "price": 210.0,
+      "category": "Non-Coffee",
+      "image_file": "mamre_020.png"
+    },
+    "mamre_021": {
+      "name": "Strawberry Cloud",
+      "price": 160.0,
+      "category": "Sodas",
+      "image_file": "mamre_021.png"
+    },
+    "mamre_022": {
+      "name": "Blueberry Cloud",
+      "price": 160.0,
+      "category": "Sodas",
+      "image_file": "mamre_022.png"
+    },
+    "mamre_023": {
+      "name": "Green Apple (With Nata de Coco)",
+      "price": 160.0,
+      "category": "Sodas",
+      "image_file": "mamre_023.png"
+    },
+    "mamre_024": {
+      "name": "Strawberry Tea",
+      "price": 160.0,
+      "category": "Tea-Based",
+      "image_file": "mamre_024.png"
+    },
+    "mamre_025": {
+      "name": "Blueberry Tea",
+      "price": 160.0,
+      "category": "Tea-Based",
+      "image_file": "mamre_025.png"
+    },
+    "mamre_026": {
+      "name": "Blue Pea Tea",
+      "price": 120.0,
+      "category": "Tea-Based",
+      "image_file": "mamre_026.png"
+    },
+    "mamre_027": {
+      "name": "Matcha Latte",
+      "price": 150.0,
+      "category": "Matcha-Based",
+      "image_file": "mamre_027.png"
+    },
+    "mamre_028": {
+      "name": "Matcha Vanilla Float",
+      "price": 170.0,
+      "category": "Matcha-Based",
+      "image_file": "mamre_028.png"
+    },
+    "mamre_029": {
+      "name": "Vanilla & Cream Matcha",
+      "price": 195.0,
+      "category": "Matcha-Based",
+      "image_file": "mamre_029.png"
+    },
+    "mamre_030": {
+      "name": "Dirty Matcha",
+      "price": 175.0,
+      "category": "Matcha-Based",
+      "image_file": "mamre_030.png"
+    },
+    "mamre_031": {
+      "name": "Butterscotch Matcha Frappe",
+      "price": 185.0,
+      "category": "Matcha-Based",
+      "image_file": "mamre_031.png"
+    },
+    "mamre_032": {
+      "name": "Berry Matcha",
+      "price": 175.0,
+      "category": "Matcha-Based",
+      "image_file": "mamre_032.png"
+    },
+    "mamre_033": {
+      "name": "Matcha Frappe",
+      "price": 185.0,
+      "category": "Matcha-Based",
+      "image_file": "mamre_033.png"
+    },
+    "mamre_034": {
+      "name": "Seasalt Matcha",
+      "price": 175.0,
+      "category": "Matcha-Based",
+      "image_file": "mamre_034.png"
+    },
+    "mamre_035": {
+      "name": "Cocoa Matcha Latte",
+      "price": 175.0,
+      "category": "Matcha-Based",
+      "image_file": "mamre_035.png"
+    },
+    "mamre_036": {
+      "name": "Roasted Matcha",
+      "price": 175.0,
+      "category": "Matcha-Based",
+      "image_file": "mamre_036.png"
+    },
+    "mamre_037": {
+      "name": "Matcha Oreo Cake",
+      "price": 195.0,
+      "category": "Matcha-Based",
+      "image_file": "mamre_037.png"
+    },
+    "mamre_038": {
+      "name": "Salted Caramel Frappe",
+      "price": 175.0,
+      "category": "Frappe",
+      "image_file": "mamre_038.png"
+    },
+    "mamre_039": {
+      "name": "Caramel & Cream Jelly Frappe",
+      "price": 175.0,
+      "category": "Frappe",
+      "image_file": "mamre_039.png"
+    },
+    "mamre_040": {
+      "name": "White Chocolate Frappe",
+      "price": 185.0,
+      "category": "Frappe",
+      "image_file": "mamre_040.png"
+    },
+    "mamre_041": {
+      "name": "Cookies & Cream Frappe",
+      "price": 175.0,
+      "category": "Frappe",
+      "image_file": "mamre_041.png"
+    },
+    "mamre_042": {
+      "name": "Strawberry & Cream Frappe",
+      "price": 170.0,
+      "category": "Frappe",
+      "image_file": "mamre_042.png"
+    },
+    "mamre_043": {
+      "name": "Blueberry & Cream Frappe",
+      "price": 170.0,
+      "category": "Frappe",
+      "image_file": "mamre_043.png"
+    },
+    "mamre_044": {
+      "name": "Strawberry Cocoa Frappe",
+      "price": 175.0,
+      "category": "Frappe",
+      "image_file": "mamre_044.png"
+    },
+    "mamre_045": {
+      "name": "Choco Chip Frappe",
+      "price": 185.0,
+      "category": "Frappe",
+      "image_file": "mamre_045.png"
+    },
+    "mamre_046": {
+      "name": "Lotus Biscoff Frappe",
+      "price": 220.0,
+      "category": "Frappe",
+      "image_file": "mamre_046.png"
+    },
+    "mamre_047": {
+      "name": "Triple Mocha Frappuccino",
+      "price": 220.0,
+      "category": "Frappe",
+      "image_file": "mamre_047.png"
+    },
+    "mamre_048": {
+      "name": "Nutella Frappe",
+      "price": 210.0,
+      "category": "Frappe",
+      "image_file": "mamre_048.png"
+    },
+    "mamre_049": {
+      "name": "Coke",
+      "price": 75.0,
+      "category": "Drinks",
+      "image_file": "mamre_049.png"
+    },
+    "mamre_050": {
+      "name": "Sprite",
+      "price": 75.0,
+      "category": "Drinks",
+      "image_file": "mamre_050.png"
+    },
+    "mamre_051": {
+      "name": "Royal",
+      "price": 75.0,
+      "category": "Drinks",
+      "image_file": "mamre_051.png"
+    },
+    "mamre_052": {
+      "name": "Pineapple Juice",
+      "price": 75.0,
+      "category": "Drinks",
+      "image_file": "mamre_052.png"
+    },
+    "mamre_053": {
+      "name": "Espresso Shot",
+      "price": 50.0,
+      "category": "Add Ons",
+      "image_file": "mamre_053.png"
+    },
+    "mamre_054": {
+      "name": "Vanilla Ice Cream",
+      "price": 50.0,
+      "category": "Add Ons",
+      "image_file": "mamre_054.png"
+    },
+    "mamre_055": {
+      "name": "Whipped Cream",
+      "price": 50.0,
+      "category": "Add Ons",
+      "image_file": "mamre_055.png"
+    },
+    "mamre_056": {
+      "name": "Coffee Jelly",
+      "price": 40.0,
+      "category": "Add Ons",
+      "image_file": "mamre_056.png"
+    },
+    "mamre_057": {
+      "name": "Sauce / Syrup",
+      "price": 30.0,
+      "category": "Add Ons",
+      "image_file": "mamre_057.png"
+    },
+    "mamre_058": {
+      "name": "Nata De Coco",
+      "price": 40.0,
+      "category": "Add Ons",
+      "image_file": "mamre_058.png"
+    },
+    "mamre_059": {
+      "name": "Beef Nachos",
+      "price": 290.0,
+      "category": "Appetizers",
+      "image_file": "mamre_059.png"
+    },
+    "mamre_060": {
+      "name": "Cheezy Nachos",
+      "price": 270.0,
+      "category": "Appetizers",
+      "image_file": "mamre_060.png"
+    },
+    "mamre_061": {
+      "name": "Plain Fries",
+      "price": 170.0,
+      "category": "Appetizers",
+      "image_file": "mamre_061.png"
+    },
+    "mamre_062": {
+      "name": "Cheezy Fries",
+      "price": 230.0,
+      "category": "Appetizers",
+      "image_file": "mamre_062.png"
+    },
+    "mamre_063": {
+      "name": "Chocolate Caramel Fries",
+      "price": 230.0,
+      "category": "Appetizers",
+      "image_file": "mamre_063.png"
+    },
+    "mamre_064": {
+      "name": "Fish and Chips",
+      "price": 240.0,
+      "category": "Appetizers",
+      "image_file": "mamre_064.png"
+    },
+    "mamre_065": {
+      "name": "Mojos",
+      "price": 210.0,
+      "category": "Appetizers",
+      "image_file": "mamre_065.png"
+    },
+    "mamre_066": {
+      "name": "Chicken Fingers with Fries",
+      "price": 240.0,
+      "category": "Appetizers",
+      "image_file": "mamre_066.png"
+    },
+    "mamre_067": {
+      "name": "Chicken Wings with Mojos",
+      "price": 370.0,
+      "category": "Appetizers",
+      "image_file": "mamre_067.png"
+    },
+    "mamre_068": {
+      "name": "Chicken (Leg and Thigh)",
+      "price": 320.0,
+      "category": "Appetizers",
+      "image_file": "mamre_068.png"
+    },
+    "mamre_069": {
+      "name": "Mamre Special Burger Steak",
+      "price": 320.0,
+      "category": "Rice Meals",
+      "image_file": "mamre_069.png"
+    },
+    "mamre_070": {
+      "name": "Fish Fillet",
+      "price": 250.0,
+      "category": "Rice Meals",
+      "image_file": "mamre_070.png"
+    },
+    "mamre_071": {
+      "name": "Pork Sisig",
+      "price": 250.0,
+      "category": "Rice Meals",
+      "image_file": "mamre_071.png"
+    },
+    "mamre_072": {
+      "name": "Pork Tonkatsu",
+      "price": 290.0,
+      "category": "Rice Meals",
+      "image_file": "mamre_072.png"
+    },
+    "mamre_073": {
+      "name": "Cordon Bleu",
+      "price": 250.0,
+      "category": "Rice Meals",
+      "image_file": "mamre_073.png"
+    },
+    "mamre_074": {
+      "name": "Longganisa de Tuguegarao",
+      "price": 170.0,
+      "category": "All Day Breakfast",
+      "image_file": "mamre_074.png"
+    },
+    "mamre_075": {
+      "name": "Tapsilog",
+      "price": 180.0,
+      "category": "All Day Breakfast",
+      "image_file": "mamre_075.png"
+    },
+    "mamre_076": {
+      "name": "Hamsilog",
+      "price": 150.0,
+      "category": "All Day Breakfast",
+      "image_file": "mamre_076.png"
+    },
+    "mamre_077": {
+      "name": "Sausage Silog",
+      "price": 150.0,
+      "category": "All Day Breakfast",
+      "image_file": "mamre_077.png"
+    },
+    "mamre_078": {
+      "name": "Corn Silog",
+      "price": 150.0,
+      "category": "All Day Breakfast",
+      "image_file": "mamre_078.png"
+    },
+    "mamre_079": {
+      "name": "Tocilog",
+      "price": 150.0,
+      "category": "All Day Breakfast",
+      "image_file": "mamre_079.png"
+    },
+    "mamre_080": {
+      "name": "Pansit Batil-Patung",
+      "price": 240.0,
+      "category": "Pasta | Noodles",
+      "image_file": "mamre_080.png"
+    },
+    "mamre_081": {
+      "name": "Pansit Batil-Patung Overload",
+      "price": 340.0,
+      "category": "Pasta | Noodles",
+      "image_file": "mamre_081.png"
+    },
+    "mamre_082": {
+      "name": "Carbonara",
+      "price": 240.0,
+      "category": "Pasta | Noodles",
+      "image_file": "mamre_082.png"
+    },
+    "mamre_083": {
+      "name": "Salted Egg Pasta",
+      "price": 240.0,
+      "category": "Pasta | Noodles",
+      "image_file": "mamre_083.png"
+    },
+    "mamre_084": {
+      "name": "Baked Mac",
+      "price": 220.0,
+      "category": "Pasta | Noodles",
+      "image_file": "mamre_084.png"
+    },
+    "mamre_085": {
+      "name": "Mac and Cheese with Honey",
+      "price": 220.0,
+      "category": "Pasta | Noodles",
+      "image_file": "mamre_085.png"
+    },
+    "mamre_086": {
+      "name": "Strawberries and Cream Waffle",
+      "price": 145.0,
+      "category": "Waffles",
+      "image_file": "mamre_086.png"
+    },
+    "mamre_087": {
+      "name": "Blueberries and Cream Waffle",
+      "price": 145.0,
+      "category": "Waffles",
+      "image_file": "mamre_087.png"
+    },
+    "mamre_088": {
+      "name": "Choco Banana Waffle",
+      "price": 145.0,
+      "category": "Waffles",
+      "image_file": "mamre_088.png"
+    },
+    "mamre_089": {
+      "name": "Premium Cheezy Burger",
+      "price": 210.0,
+      "category": "Burgers",
+      "image_file": "mamre_089.png"
+    },
+    "mamre_090": {
+      "name": "Cheezy Bacon with Mushroom",
+      "price": 240.0,
+      "category": "Burgers",
+      "image_file": "mamre_090.png"
+    },
+    "mamre_091": {
+      "name": "Chicken Burger",
+      "price": 210.0,
+      "category": "Burgers",
+      "image_file": "mamre_091.png"
+    },
+    "mamre_092": {
+      "name": "Classic Burger",
+      "price": 210.0,
+      "category": "Burgers",
+      "image_file": "mamre_092.png"
+    },
+    "mamre_093": {
+      "name": "Black Pepper BBQ Burger",
+      "price": 210.0,
+      "category": "Burgers",
+      "image_file": "mamre_093.png"
+    },
+    "mamre_094": {
+      "name": "Clubhouse Sandwich",
+      "price": 210.0,
+      "category": "Burgers",
+      "image_file": "mamre_094.png"
+    },
+    "mamre_095": {
+      "name": "Burger Add-on Fries",
+      "price": 30.0,
+      "category": "Burgers",
+      "image_file": "mamre_095.png"
+    },
+    "mamre_096": {
+      "name": "Sausage Sandwich with Fries",
+      "price": 220.0,
+      "category": "Burgers",
+      "image_file": "mamre_096.png"
+    },
+    "mamre_097": {
+      "name": "Student Meal: Sisig Rice",
+      "price": 150.0,
+      "category": "Student Meals",
+      "image_file": "mamre_097.png"
+    },
+    "mamre_098": {
+      "name": "Student Meal: Fish Fillet",
+      "price": 150.0,
+      "category": "Student Meals",
+      "image_file": "mamre_098.png"
+    },
+    "mamre_099": {
+      "name": "Student Meal: Chicken Popcorn",
+      "price": 150.0,
+      "category": "Student Meals",
+      "image_file": "mamre_099.png"
+    },
+    "mamre_100": {
+      "name": "Student Meal: Cordon Bleu",
+      "price": 150.0,
+      "category": "Student Meals",
+      "image_file": "mamre_100.png"
+    },
+    "mamre_101": {
+      "name": "Student Meal: Sweet and Sour Chicken",
+      "price": 150.0,
+      "category": "Student Meals",
+      "image_file": "mamre_101.png"
+    },
+    "mamre_102": {
+      "name": "Student Meal: Sweet and Sour Fish",
+      "price": 150.0,
+      "category": "Student Meals",
+      "image_file": "mamre_102.png"
+    },
+    "mamre_103": {
+      "name": "Student Meal: Sweet and Sour Pork",
+      "price": 150.0,
+      "category": "Student Meals",
+      "image_file": "mamre_103.png"
+    },
+    "mamre_104": {
+      "name": "Student Meal Add-on: Omelette",
+      "price": 40.0,
+      "category": "Student Meals",
+      "image_file": "mamre_104.png"
+    }
+  }
+}
