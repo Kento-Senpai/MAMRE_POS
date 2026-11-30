@@ -500,7 +500,7 @@ with header_title_col:
     st.title(f"{settings['merchant_name']}")
     st.caption("Made with Faith, Served with Love • Est. 2024")
 
-with st.expander("Google Sheets Sync, GCash QR & Store Settings (Auto-Saved)", expanded=False):
+with st.expander("Settings", expanded=False):
     col_s1, col_s2, col_s3 = st.columns(3)
     merchant_name = col_s1.text_input(
         "GCash Account Name",
@@ -555,7 +555,7 @@ with st.expander("Google Sheets Sync, GCash QR & Store Settings (Auto-Saved)", e
     up_col1, up_col2 = st.columns(2)
     with up_col1:
         gcash_upload = st.file_uploader(
-            "Upload Official GCash QR Screenshot (saves permanently)",
+            "Upload Official GCash QR",
             type=["png", "jpg", "jpeg"],
             key="gcash_qr_uploader",
         )
@@ -569,7 +569,7 @@ with st.expander("Google Sheets Sync, GCash QR & Store Settings (Auto-Saved)", e
 
     with up_col2:
         logo_upload = st.file_uploader(
-            "Upload Store Logo (saves permanently as logo.png)",
+            "Upload Store Logo",
             type=["png", "jpg", "jpeg"],
             key="store_logo_uploader",
         )
